@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uyga Vazifa</title>
+</head>
+
+<body id="bodyID">
+    <input id="in" type="text">
+    <button onclick="save()">Saqlash</button>
+    <script>
+        function save() {
+            let inputMatni = document.getElementById('in').value
+            
+            let button = document.createElement('button')
+            button.textContent = 'Delete'
+
+            button.addEventListener('click', () => {
+                h1.remove()
+            })
+            let button1 = document.createElement('button')
+            button1.textContent = 'show'
+
+            button1.addEventListener('click', () => {
+                localStorage.setItem('suz',inputMatni)
+                location.href = '25.2-dars_Uyga_Vazifa.html'
+            })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            let h1 = document.createElement('h1')
+            h1.textContent = inputMatni
+            h1.appendChild(button)
+            h1.appendChild(button1)
+
+
+
+
+
+
+            let body = document.getElementById('bodyID')
+            body.appendChild(h1)
+        }
+    </script>
+</body>
+
+</html>
